@@ -1,0 +1,67 @@
+{
+    "1125396632": {
+        "nick": "Вввввв",
+        "role": "IGL 🎯",
+        "mode": "Duo 👥",
+        "username": "taniaqwm1",
+        "reviews": [
+            {
+                "rating": 5,
+                "comment": "круто"
+            }
+        ],
+        "rating": 5.0,
+        "searching": true,
+        "server": "EU 🇪🇺"
+    },
+    "1013341260": {
+        "username": "oleksandr_ssd",
+        "nick": "SANY_WTF",
+        "role": "Fragger 💥",
+        "mode": "Duo 👥",
+        "server": "EU 🇪🇺",
+        "description": "Рар",
+        "searching": true,
+        "verified": true
+    },
+    "6961471062": {
+        "username": "exec8",
+        "searching": true,
+        "verified": true,
+        "nick": "DeformeX",
+        "role": "💥 Fragger",
+        "mode": "👨‍👨‍👦 Trio",
+        "server": "🇪🇺 EU",
+        "description": "",
+        "reviews": [
+            {
+                "rating": 5,
+                "comment": "qwerty"
+            }
+        ],
+        "rating": 5.0
+    },
+    "920501271": {
+        "username": "milfhunter_xl",
+        "searching": true,
+        "verified": true,
+        "nick": "m0ntana_a",
+        "role": "🎯 IGL",
+        "mode": "👥 Duo",
+        "server": "🇪🇺 EU",
+        "description": "",
+        "pending_verif": false,
+        "banned": false,
+        "ban_reason": "",
+        "seen": [
+            "1125396632",
+            "1013341260",
+            "6961471062"
+        ],
+        "reports": [],
+        "verif_proof": {
+            "type": "text",
+            "value": "l"
+        }
+    }
+}
